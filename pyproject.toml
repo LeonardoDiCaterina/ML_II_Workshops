@@ -83,8 +83,8 @@ w03 = ["ml-ii-workshops[classical]"]
 w04 = ["ml-ii-workshops[classical]"]
 w05 = ["ml-ii-workshops[classical,tabular]"]
 w06 = ["ml-ii-workshops[classical]"]
-w07 = ["ml-ii-workshops[classical]"]
-w08 = ["ml-ii-workshops[classical]"]
+w07 = ["ml-ii-workshops[classical,tabular]"]
+w08 = ["ml-ii-workshops[classical,tabular]"]
 w09 = ["ml-ii-workshops[classical,prophet]"]
 w10 = ["ml-ii-workshops[deeplearning]"]
 w11 = ["ml-ii-workshops[deeplearning]"]
@@ -109,7 +109,8 @@ testpaths = [
     "workshop_03_benchmarks/tests",
     "workshop_04_evaluation/tests",
     "workshop_05_regression/tests",
-    "workshop_06_classical_benchmarks/tests"
+    "workshop_06_classical_benchmarks/tests",
+    "workshop_07_real_time_data/tests"
 ]
 python_files = ["test_*.py"]
 addopts = "-v --tb=short"

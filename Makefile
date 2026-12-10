@@ -1,4 +1,4 @@
-.PHONY: help grade grade-all scaffold test test-00 test-01 test-02 test-solution-02 test-03 test-solution-03 test-04 test-solution-04 test-05 test-06 test-solution-06 clean env install-core install-classical install-tabular install-dl install-prophet install-timestral install-all
+.PHONY: help grade grade-all scaffold test test-00 test-01 test-02 test-solution-02 test-03 test-solution-03 test-04 test-solution-04 test-05 test-06 test-solution-06 test-07 test-solution-07 clean env install-core install-classical install-tabular install-dl install-prophet install-timestral install-all
 
 help:
 	@echo "Available commands:"
@@ -93,3 +93,9 @@ test-06:
 
 test-solution-06:
 	AUTOGRADE_TARGET=instructor pytest workshop_06_classical_benchmarks/tests/
+
+test-07:
+	pytest workshop_07_real_time_data/tests/
+
+test-solution-07:
+	AUTOGRADE_TARGET=instructor pytest workshop_07_real_time_data/tests/
