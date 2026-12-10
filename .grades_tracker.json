@@ -168,5 +168,15 @@
     "attempts": 0,
     "status": "\u26aa Pending",
     "last_run": "\u2014"
+  },
+  "workshop_07_real_time_data": {
+    "num": "07",
+    "topic": "Real-Time Data, As-Of Features & Ridge Benchmark",
+    "score": null,
+    "passed": 0,
+    "total": 0,
+    "attempts": 0,
+    "status": "\u26aa Pending",
+    "last_run": "\u2014"
   }
 }
