@@ -178,5 +178,15 @@
     "attempts": 0,
     "status": "\u26aa Pending",
     "last_run": "\u2014"
+  },
+  "workshop_08_gradient_boosting": {
+    "num": "08",
+    "topic": "Gradient Boosting & Tree Ensembles for Forecasting",
+    "score": null,
+    "passed": 0,
+    "total": 0,
+    "attempts": 0,
+    "status": "\u26aa Pending",
+    "last_run": "\u2014"
   }
 }
