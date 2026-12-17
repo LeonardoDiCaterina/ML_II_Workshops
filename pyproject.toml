@@ -110,7 +110,8 @@ testpaths = [
     "workshop_04_evaluation/tests",
     "workshop_05_regression/tests",
     "workshop_06_classical_benchmarks/tests",
-    "workshop_07_real_time_data/tests"
+    "workshop_07_real_time_data/tests",
+    "workshop_08_gradient_boosting/tests"
 ]
 python_files = ["test_*.py"]
 addopts = "-v --tb=short"

@@ -29,7 +29,7 @@ WORKSHOPS = [
     ("workshop_05_regression", "05", "Time Series Regression & Spurious Correlation"),
     ("workshop_06_classical_benchmarks", "06", "Classical Benchmarks: ETS, ARIMA, SARIMA & ARIMAX"),
     ("workshop_07_real_time_data", "07", "Real-Time Data, As-Of Features & Ridge Benchmark"),
-    ("workshop_08_advanced_arima", "08", "Seasonal ARIMA, SARIMAX & Fourier Terms"),
+    ("workshop_08_gradient_boosting", "08", "Gradient Boosting & Tree Ensembles for Forecasting"),
     ("workshop_09_prophet_garch", "09", "Additive Models (Prophet) & GARCH Volatility"),
     ("workshop_10_deep_learning", "10", "Sequence Modeling with PyTorch RNN & LSTM"),
     ("workshop_11_transformers", "11", "Temporal Fusion Transformer & Self-Attention"),
